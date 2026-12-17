@@ -1,16 +1,16 @@
 <div align="center">
 
-# 👋 Hey, I'm Kian
+# 👋 Hey, I'm Kias
 
-### Software Engineer | Full-Stack | Backend | Python | FastAPI | Node.js | React | AI | LLM
+### AI Engineer | Full-Stack | Backend | Python | FastAPI | Node.js | React | LLM
 
-**Email:** [kian.ilmy@gmail.com](mailto:kian.ilmy@gmail.com)   |   **WhatsApp / Telegram:** [+995 598 193 800](https://wa.me/995598193800)
+**Email:** [kiasilmyy@gmail.com](mailto:kiasilmyy@gmail.com)   |   **WhatsApp / Telegram:** [+995 598 193 800](https://wa.me/995598193800)
 
 </div>
 
 ## 🚀 About Me
 
-**Software Engineer** with **7+ years** of experience building digital products across **AI automation, SaaS, media, and Web3**. Experienced in developing full-stack applications, backend platforms, real-time systems, and AI-powered products from architecture through production. Strong background in Node.js, React, FastAPI, Python, SQL, APIs, and WebSockets, with hands-on experience integrating third-party services, LLMs, and automation workflows. Focused on reliable, scalable software with measurable improvements in performance, efficiency, and user experience.
+**Software Engineer** with **7+ years** of experience building digital products across AI automation, SaaS, Media, Mobile Gaming, and Web3. Across previous roles I built full-stack applications, backend platforms, real-time systems, and AI-powered products from MVP through production. Strong background in Python, TypeScript, Node.js, React, and SQL, with hands-on experience integrating generative AI models and automation workflows. Focused on reliable, scalable software with measurable improvements in performance, security, and user experience.
 
 ## 💻 Tech Stack
 
