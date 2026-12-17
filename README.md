@@ -2,7 +2,7 @@
 
 # 👋 Hey, I'm Kias
 
-### AI Engineer | Full-Stack | Backend | Python | FastAPI | Node.js | React | LLM
+### AI Engineer | Full-Stack | Backend | LLM | Platform & Solutions Architect
 
 **Email:** [kiasilmyy@gmail.com](mailto:kiasilmyy@gmail.com)   |   **WhatsApp / Telegram:** [+995 598 193 800](https://wa.me/995598193800)
 
