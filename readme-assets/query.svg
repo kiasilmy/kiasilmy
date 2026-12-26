@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="1100" viewBox="0 0 380 1100" role="img" aria-label="Query RAG workflow">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF6B4A"/><stop offset="100%" stop-color="#FF8F3C"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF8F3C"/><stop offset="100%" stop-color="#FFB347"/></linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFB347"/><stop offset="100%" stop-color="#F5D76E"/></linearGradient>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2DD4BF"/><stop offset="100%" stop-color="#14B8A6"/></linearGradient>
+    <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#22D3EE"/><stop offset="100%" stop-color="#06B6D4"/></linearGradient>
+    <linearGradient id="g6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#818CF8"/><stop offset="100%" stop-color="#6366F1"/></linearGradient>
+    <linearGradient id="g7" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#8B5CF6"/></linearGradient>
+    <linearGradient id="g8" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F472B6"/><stop offset="100%" stop-color="#EC4899"/></linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity="0.18"/></filter>
+    <marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#8b949e"/></marker>
+
+    <symbol id="i-chat" viewBox="0 0 24 24">
+      <path d="M5 5.5h11.5A2.5 2.5 0 0 1 19 8v6a2.5 2.5 0 0 1-2.5 2.5H10L6 20v-3.5H5A2.5 2.5 0 0 1 2.5 14V8A2.5 2.5 0 0 1 5 5.5z" fill="none"/>
+      <circle cx="17.5" cy="6.5" r="3.8" fill="none"/>
+      <path d="M17.5 5v2l1.3 1"/>
+    </symbol>
+    <symbol id="i-rewrite" viewBox="0 0 24 24">
+      <path d="M13 4.5 18.5 10 9 19.5H3.5V14z" fill="none"/>
+      <path d="M11 6.5 16.5 12"/>
+      <path d="M16 15.5h5M18.5 13v5"/>
+    </symbol>
+    <symbol id="i-vectors" viewBox="0 0 24 24">
+      <circle cx="6" cy="6" r="2.2" fill="currentColor" stroke="none"/>
+      <circle cx="18" cy="8" r="2.2" fill="currentColor" stroke="none"/>
+      <circle cx="9" cy="18" r="2.2" fill="currentColor" stroke="none"/>
+      <circle cx="17" cy="17" r="1.8" fill="currentColor" stroke="none"/>
+      <path d="M7.5 7.2 16.2 9.2M7.2 7.8 9.5 16.2M16.5 9.5 16.2 15.5"/>
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <circle cx="10.5" cy="10.5" r="6" fill="none"/>
+      <path d="M15 15.2 20 20.2" stroke-width="2"/>
+      <path d="M7.8 10.5h5.4M10.5 7.8v5.4"/>
+    </symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24">
+      <path d="M15.5 4.2a4.2 4.2 0 0 0-5.9 5.9L4 15.7 7.3 19l5.6-5.6a4.2 4.2 0 0 0 2.6-9.2z" fill="none"/>
+      <path d="M12.8 7.5 16 10.7"/>
+    </symbol>
+    <symbol id="i-rank" viewBox="0 0 24 24">
+      <path d="M5 19V11M10 19V6M15 19v-5"/>
+      <path d="M18 8.5 21 11.5 18 14.5"/>
+    </symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24">
+      <rect x="5" y="8" width="12" height="10" rx="2" fill="none"/>
+      <path d="M8 5h11a2 2 0 0 1 2 2v9"/>
+      <path d="M8 12h6M8 15.5h4"/>
+      <path d="M17.5 10.5v4M15.5 12.5h4"/>
+    </symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24">
+      <path d="M12 2.8 13.8 8.5 19.5 10.3 13.8 12.1 12 17.8 10.2 12.1 4.5 10.3 10.2 8.5z" fill="none"/>
+      <path d="M18.2 15.2 19 18 21.8 18.8 19 19.6 18.2 22.4 17.4 19.6 14.6 18.8 17.4 18z" fill="none"/>
+      <path d="M5.2 14.5 5.9 16.8 8.2 17.5 5.9 18.2 5.2 20.5 4.5 18.2 2.2 17.5 4.5 16.8z" fill="none"/>
+    </symbol>
+
+    <style>
+      .title { font: 700 22px ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif; fill: #6e7781; }
+      .lbl { font: 700 16px ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif; fill: #0B1220; }
+      .lbl-lg { font: 700 20px ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif; fill: #0B1220; }
+      .hint { font: 500 12px ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif; fill: #0B1220; opacity: 0.72; }
+      .badge { fill: #ffffff; opacity: 0.34; }
+      .icon {
+        fill: none; stroke: #0B1220; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+        color: #0B1220; opacity: 0.55;
+      }
+      .flow {
+        fill: none; stroke: #8b949e; stroke-width: 2.5; stroke-dasharray: 6 8;
+        marker-end: url(#ah); opacity: 0.9; animation: dash 1.2s linear infinite;
+      }
+      .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.6s ease-in-out infinite; }
+      .pulse2 { transform-box: fill-box; transform-origin: center; animation: pulse 2.6s ease-in-out infinite .25s; }
+      .pulse3 { transform-box: fill-box; transform-origin: center; animation: pulse 2.6s ease-in-out infinite .5s; }
+      .pulse4 { transform-box: fill-box; transform-origin: center; animation: pulse 2.6s ease-in-out infinite .75s; }
+      .pulse5 { transform-box: fill-box; transform-origin: center; animation: pulse 2.6s ease-in-out infinite 1s; }
+      @keyframes dash { to { stroke-dashoffset: -28; } }
+      @keyframes pulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.015)} }
+    </style>
+  </defs>
+
+  <text class="title" x="190" y="42" text-anchor="middle">Query</text>
+
+  <g class="pulse" filter="url(#soft)">
+    <rect x="50" y="60" width="280" height="100" rx="18" fill="url(#g1)"/>
+    <circle class="badge" cx="86" cy="110" r="24"/>
+    <use href="#i-chat" class="icon" x="73" y="97" width="26" height="26"/>
+    <text class="lbl" x="210" y="116" text-anchor="middle">Question + History</text>
+  </g>
+  <path class="flow" d="M190 160 V184" stroke-dasharray="6 8"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.2s" repeatCount="indefinite"/></path>
+
+  <g class="pulse2" filter="url(#soft)">
+    <rect x="50" y="186" width="280" height="100" rx="18" fill="url(#g2)"/>
+    <circle class="badge" cx="86" cy="236" r="24"/>
+    <use href="#i-rewrite" class="icon" x="73" y="223" width="26" height="26"/>
+    <text class="lbl" x="210" y="242" text-anchor="middle">Rewrite &amp; Expand</text>
+  </g>
+  <path class="flow" d="M190 286 V310" stroke-dasharray="6 8"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.2s" repeatCount="indefinite"/></path>
+
+  <g class="pulse3" filter="url(#soft)">
+    <rect x="50" y="312" width="280" height="100" rx="18" fill="url(#g3)"/>
+    <circle class="badge" cx="86" cy="362" r="24"/>
+    <use href="#i-vectors" class="icon" x="73" y="349" width="26" height="26"/>
+    <text class="lbl" x="210" y="368" text-anchor="middle">Embed Query</text>
+  </g>
+  <path class="flow" d="M190 412 V436" stroke-dasharray="6 8"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.2s" repeatCount="indefinite"/></path>
+
+  <g class="pulse4" filter="url(#soft)">
+    <rect x="50" y="438" width="280" height="118" rx="18" fill="url(#g4)"/>
+    <circle class="badge" cx="86" cy="497" r="24"/>
+    <use href="#i-search" class="icon" x="73" y="484" width="26" height="26"/>
+    <text class="lbl" x="210" y="492" text-anchor="middle">Vector Search</text>
+    <text class="hint" x="210" y="516" text-anchor="middle">Semantic Retrieval</text>
+  </g>
+  <path class="flow" d="M190 556 V580" stroke-dasharray="6 8"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.2s" repeatCount="indefinite"/></path>
+
+  <g class="pulse5" filter="url(#soft)">
+    <rect x="50" y="582" width="280" height="118" rx="18" fill="url(#g5)"/>
+    <circle class="badge" cx="86" cy="641" r="24"/>
+    <use href="#i-tool" class="icon" x="73" y="628" width="26" height="26"/>
+    <text class="lbl" x="210" y="636" text-anchor="middle">Tool Calls</text>
+    <text class="hint" x="210" y="660" text-anchor="middle">when agentic</text>
+  </g>
+  <path class="flow" d="M190 700 V724" stroke-dasharray="6 8"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.2s" repeatCount="indefinite"/></path>
+
+  <g class="pulse" filter="url(#soft)">
+    <rect x="50" y="726" width="280" height="100" rx="18" fill="url(#g6)"/>
+    <circle class="badge" cx="86" cy="776" r="24"/>
+    <use href="#i-rank" class="icon" x="73" y="763" width="26" height="26"/>
+    <text class="lbl" x="210" y="782" text-anchor="middle">Rerank &amp; Chop</text>
+  </g>
+  <path class="flow" d="M190 826 V850" stroke-dasharray="6 8"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.2s" repeatCount="indefinite"/></path>
+
+  <g class="pulse2" filter="url(#soft)">
+    <rect x="50" y="852" width="280" height="100" rx="18" fill="url(#g7)"/>
+    <circle class="badge" cx="86" cy="902" r="24"/>
+    <use href="#i-layers" class="icon" x="73" y="889" width="26" height="26"/>
+    <text class="lbl" x="210" y="898" text-anchor="middle">Prompt</text>
+    <text class="lbl" x="210" y="918" text-anchor="middle">Augmentation</text>
+  </g>
+  <path class="flow" d="M190 952 V980" stroke-dasharray="6 8"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.2s" repeatCount="indefinite"/></path>
+
+  <g class="pulse3" filter="url(#soft)">
+    <rect x="50" y="982" width="280" height="140" rx="18" fill="url(#g8)"/>
+    <circle class="badge" cx="90" cy="1052" r="28"/>
+    <use href="#i-spark" class="icon" x="75" y="1037" width="30" height="30"/>
+    <text class="lbl-lg" x="210" y="1058" text-anchor="middle">LLM Answer</text>
+  </g>
+</svg>

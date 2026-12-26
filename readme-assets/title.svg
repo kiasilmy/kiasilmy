@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="64" viewBox="0 0 720 64" role="img" aria-label="This isn't a bio. It's how I do RAG.">
+  <defs>
+    <linearGradient id="ragGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6B4A">
+        <animate attributeName="stop-color" values="#FF6B4A;#FFB347;#22D3EE;#A78BFA;#F472B6;#FF6B4A" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#A78BFA;#F472B6;#FF6B4A;#FFB347;#22D3EE" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#A78BFA">
+        <animate attributeName="stop-color" values="#A78BFA;#F472B6;#FF6B4A;#FFB347;#22D3EE;#A78BFA" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6B4A" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#FF8F3C"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="80%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="1.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .lead {
+        font: 500 22px ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+        fill: #6e7781;
+      }
+      .strike {
+        stroke: #F472B6;
+        stroke-width: 2;
+        stroke-linecap: round;
+        opacity: 0.7;
+      }
+      .mid {
+        font: 600 22px ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+        fill: #6e7781;
+      }
+      .rag {
+        font: 800 26px ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+        fill: url(#ragGrad);
+        letter-spacing: 0.04em;
+      }
+      .chip {
+        fill: none;
+        stroke: url(#ragGrad);
+        stroke-width: 1.6;
+      }
+      .spark {
+        fill: #22D3EE;
+        opacity: 0.85;
+      }
+    </style>
+  </defs>
+
+  <!-- soft accent line -->
+  <path d="M90 54 H630" stroke="url(#lineGrad)" stroke-width="2" stroke-linecap="round" opacity="0.85">
+    <animate attributeName="opacity" values="0.45;0.95;0.45" dur="3.5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- "This isn't a bio." with soft strike -->
+  <text class="lead" x="118" y="34">This isn’t a bio.</text>
+  <path class="strike" d="M118 28 H268" stroke-dasharray="150" stroke-dashoffset="0">
+    <animate attributeName="stroke-dashoffset" values="150;0" dur="1.2s" fill="freeze"/>
+  </path>
+
+  <!-- continuation -->
+  <text class="mid" x="278" y="34">It’s how I do</text>
+
+  <!-- RAG chip -->
+  <rect class="chip" x="412" y="10" width="92" height="34" rx="17" filter="url(#softGlow)"/>
+  <text class="rag" x="458" y="35" text-anchor="middle">RAG</text>
+
+  <!-- tiny sparks -->
+</svg>
